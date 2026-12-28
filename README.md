@@ -25,16 +25,16 @@ Cross-validation RMSE in cycles (lower is better):
  
 | Model | Raw sensors | With 50-cycle rolling features |
 |---|---|---|
-| Linear Regression | 21.63 | 19.15 |
-| Random Forest | 18.73 | 15.46 |
-| XGBoost | 18.56 | **14.61** |
+| Linear Regression | 21.66 | 19.23 |
+| Random Forest | 18.73 | 15.45 |
+| XGBoost | 18.56 | **14.62** |
  
 Final XGBoost model on the test set (prediction at each engine's last cycle, true RUL capped at 125):
  
 | Metric | Value |
 |---|---|
-| RMSE | **14.98** |
-| NASA asymmetric score | 507.7 |
+| RMSE | **15.63** |
+| NASA asymmetric score | 610.7 |
  
 ![Predicted vs actual RUL](pred_vs_actual.png)
  
@@ -60,7 +60,7 @@ The top features are s11 (static pressure at the compressor outlet), s4 (low-pre
 pip install -r requirements.txt
 ```
  
-Open `01_explore.ipynb` and select **Run All**.
+Open `explore.ipynb` and select **Run All**.
  
 ## Next steps
  
